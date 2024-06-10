@@ -1,4 +1,4 @@
-## logger.ts
+### logger.ts
 
 The `logger.ts` file contains the implementation of the `LogService` and `Namespace` classes, which are used for logging messages with optional variables.
 
