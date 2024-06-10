@@ -4,9 +4,6 @@ Welcome to the Tagged wiki! Here you will find all the information you need to g
 
 ## Table of Contents
 
-- [Description](/liammcmanu/Tagged/wiki/Auth-Service)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Contributing](#contributing)
-- [License](#license)
-- [Privacy](#privacy)
+- [AuthService](/liammcmanu/Tagged/wiki/Auth-Service)
+- [Logging](#installation)
+
