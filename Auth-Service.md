@@ -1,5 +1,3 @@
-### AuthService Class
-
 The `AuthService` class is responsible for handling authentication-related tasks. It contains the following methods:
 
 #### getAuthToken Method
