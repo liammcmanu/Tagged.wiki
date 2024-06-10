@@ -4,7 +4,7 @@ Welcome to the Tagged wiki! Here you will find all the information you need to g
 
 ## Table of Contents
 
-- [Description](#description)
+- [Description](/Auth-Service)
 - [Installation](#installation)
 - [Usage](#usage)
 - [Contributing](#contributing)
