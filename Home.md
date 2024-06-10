@@ -5,5 +5,5 @@ Welcome to the Tagged wiki! Here you will find all the information you need to g
 ## Table of Contents
 
 - [AuthService](/liammcmanu/Tagged/wiki/Auth-Service)
-- [Logging](#installation)
+- [Logging](/liammcmanu/Tagged/wiki/The-Logger...)
 
